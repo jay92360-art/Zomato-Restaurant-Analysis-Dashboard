@@ -34,9 +34,10 @@ This project analyzes the Zomato restaurant dataset to uncover insights into res
 - Analyzed restaurant pricing trends.
 
 ## 🖼️ Dashboard Preview
-(Add screenshots here)
 
-![Dashboard](Images/dashboard.png)
+<img width="1310" height="732" alt="Screenshot 2026-07-20 163847" src="https://github.com/user-attachments/assets/9cbba082-cb63-47b4-bff5-62d563ffbbef" />
+
+
 
 ## 📁 Repository Structure
 ```
