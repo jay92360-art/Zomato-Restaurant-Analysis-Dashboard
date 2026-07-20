@@ -60,5 +60,5 @@ Zomato-Analysis/
 ## 👤 Author
 **Jay Parmar**
 
-LinkedIn: (Add your LinkedIn profile)  
-GitHub: (Add your GitHub profile)
+LinkedIn: (www.linkedin.com/in/jay-parmar-8aa401220)  
+GitHub: (jay92360-art)
